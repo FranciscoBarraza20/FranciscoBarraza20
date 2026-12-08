@@ -74,17 +74,23 @@ Aplicación web full-stack para la gestión de carteleras, con selección intera
   </tr>
 </table>
 
-**TEATRO LA DIVINE**
-
-Aplicación web full-stack para la gestión de carteleras, con selección interactiva de asientos y procesamiento de compras en línea. Generación automática de entradas en formato PDF. Panel administrativo para el control de funciones.
 
 
-<a href="https://github.com/TU_USUARIO/teatro-la-divine"><img src="https://img.shields.io/badge/Ver%20repositorio-0d1117?style=for-the-badge&logo=github" alt="Repo Teatro" /></a>
+<table>
+  <tr>
+    <td width="75%" valign="middle">
+
+**ASTRAL**
+
+Desarrollo de un proyecto de Machine Learning para la identificación de exoplanetas análogos a la Tierra a partir de sus características físicas, usando catálogos de la NASA y Gaia.
+Combina modelos de similitud, simulación Monte Carlo de zona habitable y una red neuronal en PyTorch.
+
+
+<a href="https://github.com/TU_USUARIO/astral"><img src="https://img.shields.io/badge/Ver%20repositorio-0d1117?style=for-the-badge&logo=github" alt="Repo Astral" /></a>
 
 </td>
-    
+   
   </tr>
 </table>
-
 
 
