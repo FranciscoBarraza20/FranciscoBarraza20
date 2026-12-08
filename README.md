@@ -74,4 +74,17 @@ Aplicación web full-stack para la gestión de carteleras, con selección intera
   </tr>
 </table>
 
+**TEATRO LA DIVINE**
+
+Aplicación web full-stack para la gestión de carteleras, con selección interactiva de asientos y procesamiento de compras en línea. Generación automática de entradas en formato PDF. Panel administrativo para el control de funciones.
+
+
+<a href="https://github.com/TU_USUARIO/teatro-la-divine"><img src="https://img.shields.io/badge/Ver%20repositorio-0d1117?style=for-the-badge&logo=github" alt="Repo Teatro" /></a>
+
+</td>
+    
+  </tr>
+</table>
+
+
 
