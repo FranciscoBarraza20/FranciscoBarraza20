@@ -87,23 +87,18 @@ Desarrollo de un sistema de visión por computadora que permite automatizar proc
 
 ---
 
-<div align="center">
+## Certificaciones
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center">
       <img width="150" alt="Introduction to Cybersecurity" src="https://github.com/user-attachments/assets/858b670e-a9b3-4968-aecf-7960c36e5953" /><br/>
-      <b>Introduction to Cybersecurity</b><br/>
-      <sub>Cisco Networking Academy</sub>
+      <b>Introduction to Cybersecurity</b>
     </td>
-    <td align="center" width="50%">
+    <td align="center">
       <img width="150" alt="Ethical Hacker" src="https://github.com/user-attachments/assets/e2abf7e9-11eb-4ff3-ba22-043d213879a7" /><br/>
-      <b>Ethical Hacker</b><br/>
-      <sub>Cisco Networking Academy</sub>
+      <b>Ethical Hacker</b>
     </td>
   </tr>
 </table>
-
-</div>
-
 
