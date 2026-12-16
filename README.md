@@ -92,4 +92,23 @@ Desarrollo de un sistema de visión por computadora que permite automatizar proc
   </tr>
 </table>
 
+---
+
+<table>
+  <tr>
+    <td width="75%" valign="middle">
+
+**SAMPLIX MINERY - ARGOS**
+
+Desarrollo de un sistema de visión por computadora que permite automatizar procesos de muestreo de mineral para la empresa de ENAMI. Solución para apoyar a pirquineros y dueños de pequeña y mediana minería.
+
+
+<a href="https://github.com/TU_USUARIO/astral"><img src="https://img.shields.io/badge/Ver%20repositorio-0d1117?style=for-the-badge&logo=github" alt="Repo Astral" /></a>
+
+</td>
+   
+  </tr>
+</table>
+
+
 
